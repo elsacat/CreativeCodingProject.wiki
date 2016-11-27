@@ -24,19 +24,21 @@ Et maintenant je suis en train de décomposer les  données reçues (les objets)
 
 Ci-dessus, les informations qui m’intéressent provenant de wikidata.
 
-Etape 0 : 
-<img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/peintresListe0.PNG" width="50">
+### Etape 0 : 
+<img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/peintresListe0.PNG" width="100">
 
 Etape 1 : (ID + nom de l’artiste)
-![ID + Nom](https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/listePeintre2.PNG)
-Etape 2 : ID + informations précise + image s’il y en a une
-![](https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/listepeintre.PNG)
-Etape 3 : visualisation rudimentaire des informations 
+<img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/listePeintre2.PNG" width="100">
+
+### Etape 2 : ID + informations précise + image s’il y en a une
+<img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/listepeintre.PNG" width="200">
+
+### Etape 3 : visualisation rudimentaire des informations 
 Pour l’instant chaque rectangle représente la vie d’un artiste français appartenant au mouvement impressionniste. Sa position x correspond à son année de naissance (entre 1825 jusqu’à 1909)
 sa longueur représente sa durée de vie.
 ![rectange gris](https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/creativeCoding.PNG)
 
-Etape 4:visualisation un peu plu élaborée
+### Etape 4 : visualisation un peu plu élaborée
 Maintenant, la largeur du rectangle correspond à la durée de vie. 
 ![](https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/creativeCoding01.PNG)
 
