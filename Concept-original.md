@@ -6,6 +6,7 @@ Je trouve en effet qu’il n’est pas facile de comprendre rapidement comment l
 Cela est donc le but but de mon projet. 
 Pour l’instant j’ai choisi de travailler avec la catégorie des impressionnistes français mais cela peut encore changer.
 
+
 ![Category:French Impressionist](https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/wikidata.PNG)
 
 - Premières étapes (Documentation, Image, Croquis, Code, etc.)
@@ -24,6 +25,7 @@ Et maintenant je suis en train de décomposer les  données reçues (les objets)
 Ci-dessus, les informations qui m’intéressent provenant de wikidata.
 
 Etape 0 : 
+<img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/peintresListe0.PNG" width="50">
 ![liste0](https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/peintresListe0.PNG)
 Etape 1 : (ID + nom de l’artiste)
 ![ID + Nom](https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/listePeintre2.PNG)
