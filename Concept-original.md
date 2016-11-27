@@ -25,13 +25,13 @@ Et maintenant je suis en train de décomposer les  données reçues (les objets)
 Ci-dessus, les informations qui m’intéressent provenant de wikidata.
 
 ### Etape 0 : 
-<img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/peintresListe0.PNG" width="100">
+<img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/peintresListe0.PNG" width="70">
 
-Etape 1 : (ID + nom de l’artiste)
+### Etape 1 : ID + nom de l’artiste
 <img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/listePeintre2.PNG" width="100">
 
 ### Etape 2 : ID + informations précise + image s’il y en a une
-<img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/listepeintre.PNG" width="200">
+<img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/listepeintre.PNG" width="300">
 
 ### Etape 3 : visualisation rudimentaire des informations 
 Pour l’instant chaque rectangle représente la vie d’un artiste français appartenant au mouvement impressionniste. Sa position x correspond à son année de naissance (entre 1825 jusqu’à 1909)
