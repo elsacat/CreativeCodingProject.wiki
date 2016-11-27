@@ -26,7 +26,7 @@ Ci-dessus, les informations qui m’intéressent provenant de wikidata.
 
 Etape 0 : 
 <img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/peintresListe0.PNG" width="50">
-![liste0](https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/peintresListe0.PNG)
+
 Etape 1 : (ID + nom de l’artiste)
 ![ID + Nom](https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/listePeintre2.PNG)
 Etape 2 : ID + informations précise + image s’il y en a une
