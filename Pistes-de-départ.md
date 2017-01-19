@@ -42,3 +42,7 @@ sa longueur représente sa durée de vie.
 Maintenant, la largeur du rectangle correspond à la durée de vie. 
 ![](https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/creativeCoding01.PNG)
 
+### Évolution du concept
+
+Tout en travaillant sur les peintres, j'ai
+
