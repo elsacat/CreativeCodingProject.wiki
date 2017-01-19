@@ -1,3 +1,7 @@
-http://ucsdnews.ucsd.edu/pressrelease/mellon_foundation_supports_new_software_tools_for_humanities_researchers/
-https://www.brainpickings.org/2013/06/07/painters-lives-accurat-giorgia-lupi/
-https://www.flickr.com/photos/accurat/sets/72157633953437972/
+[Chris Harrison](http://www.chrisharrison.net/index.php/Visualizations/Welcome)
+[willmuto](http://www.willmuto.com/art/wikipedia/)
+[Wikipedia Random page:](http://en.wikipedia.org/wiki/Special:Randompage)
+[Visual Thesaurus](https://www.visualthesaurus.com)
+[Mellon Foundation Supports New Software Tools for Humanities Researchers](http://ucsdnews.ucsd.edu/pressrelease/mellon_foundation_supports_new_software_tools_for_humanities_researchers/)
+[Painters Lives Accurat Giorgia Lupi](https://www.brainpickings.org/2013/06/07/painters-lives-accurat-giorgia-lupi/)
+[quese ce que cest](https://www.flickr.com/photos/accurat/sets/72157633953437972/)
