@@ -1,3 +1,4 @@
+Voici la liste de références qui m'ont inspirées certaines pour la forme, d'autres pour le contenu. 
 * [Chris Harrison](http://www.chrisharrison.net/index.php/Visualizations/Welcome) <br>
 * [willmuto](http://www.willmuto.com/art/wikipedia/) <br>
 * [Wikipedia Random page:](http://en.wikipedia.org/wiki/Special:Randompage) <br>
