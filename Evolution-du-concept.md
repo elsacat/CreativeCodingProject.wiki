@@ -1,5 +1,5 @@
 Mon idée de base était de travailler avec wikidata pour aller à la racine de l’information.
-Celle-ci a un peu évoluer.
+Celle-ci a un peu évolué.
 Un outil pour m’aider à découvrir/apprendre/explorer les concepts de Human-Computer interaction.
 Je voudrais faire mon projet pratique et théorique du master sur les technologies dans l'éducation. Or il me manque des concepts fontamentaux. 
 Comme il y en a des centaines de concepts: 
