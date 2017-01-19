@@ -1,9 +1,16 @@
 Voici la liste de références qui m'ont inspirées certaines pour la forme, d'autres pour le contenu. 
 ## Exemples de visualisations:
 * [Chris Harrison](http://www.chrisharrison.net/index.php/Visualizations/Welcome) <br>
-* [willmuto](http://www.willmuto.com/art/wikipedia/) <br>
-* [Wikipedia Random page:](http://en.wikipedia.org/wiki/Special:Randompage) <br>
-* [Visual Thesaurus](https://www.visualthesaurus.com) <br>
-* [Mellon Foundation Supports New Software Tools for Humanities Researchers](http://ucsdnews.ucsd.edu/pressrelease /mellon_foundation_supports_new_software_tools_for_humanities_researchers/) <br>
-* [Painters Lives Accurat Giorgia Lupi](https://www.brainpickings.org/2013/06/07/painters-lives-accurat-giorgia-lupi/) <br>
-* [quese ce que cest](https://www.flickr.com/photos/accurat/sets/72157633953437972/)<br>
+* [Wikivis](http://scimaps.org/web/maps/wikipedia/) <br>
+## Applications interactives utilisant wikipedia ou d'autres sources de contenu encyclopédique: 
+* [The Wikipedia Effect](http://www.willmuto.com/art/wikipedia/) <br>
+* [Wikistalker](http://sepans.com/sp/works/wikistalker/) <br>
+* [Thinkmap Visual Thesaurus](https://www.visualthesaurus.com) <br>
+
+## API & Libraries used
+* [Wikipedia Random page](http://en.wikipedia.org/wiki/Special:Randompage) <br>
+* [API Wikipedia](https://fr.wikipedia.org/w/api.php)
+* [API Mediawiki](https://www.mediawiki.org/wiki/API:Main_page)
+* [CanvasJS](http://canvasjs.com/)
+* [HTML5 & JavaScript Line Charts](http://canvasjs.com/html5-javascript-line-chart/)
+* [Mellon Foundation Supports New Software Tools for Humanities Researchers](http://ucsdnews.ucsd.edu/pressrelease 
