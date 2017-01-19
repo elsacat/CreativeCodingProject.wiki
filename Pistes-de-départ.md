@@ -1,14 +1,16 @@
+Voici mes pistes de départ pour le projet. 
 Titre : Wikizualeasy
-Description écrite de l’idée :
-Je voulais en savoir plus et comprendre le fonctionnement de wikidata. 
-« Wikidata is a free and open knowledge base that can be read and edited by both humans and machines. »
-Je trouve en effet qu’il n’est pas facile de comprendre rapidement comment les données sont structurées et donc de visualiser ces données, surtout de manière dynamiques et interactives.
-Cela est donc le but but de mon projet. 
-Pour l’instant j’ai choisi de travailler avec la catégorie des impressionnistes français mais cela peut encore changer.
+Mon idée de base était de travailler avec wikidata pour aller à la racine de l’information. 
 
+> Wikidata is a free and open knowledge base that can be read and edited by both humans and machines.
+> Wikidata acts as central storage for the structured data of its Wikimedia sister projects including Wikipedia, Wikivoyage, Wikisource, and others. 
 
+Je voulais explorer et comprendre le fonctionnement de wikidata car je trouvais en effet qu’il n’était pas facile de comprendre rapidement comment les données sont structurées et donc de visualiser ces données, surtout de manière dynamiques et interactives.
+Cela était donc le but but de mon projet. 
+
+Comme point de départ, j’avais choisi de travailler avec la catégorie des impressionnistes français car c'était une catégorie d'objets similaires et comparables. 
 ![Category:French Impressionist](https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/wikidata.PNG)
-
+Ci dessous, j'ai documenté les différentes étapes d'exploration de l'API wikidat
 - Premières étapes (Documentation, Image, Croquis, Code, etc.)
 
 Dossier du projet : https://github.com/elsacat/CreativeCodingProject
@@ -20,9 +22,7 @@ vision assez rapide
 
 On m’a beaucoup aidé à effectuer le lien entre l’api de wikidata et javascript de sorte à ce que j’arrive à comprendre un peu mieux la structure de wikidata ainsi que la manière dont les données sont organisées.  
 
-Et maintenant je suis en train de décomposer les  données reçues (les objets) afin d’isoler les informations qui m’intéressent. Ci dessous, ce sont les étapes progressives de la récupération des données. 
-
-Ci-dessus, les informations qui m’intéressent provenant de wikidata.
+Ensuite, j'ai décomposé les  données reçues (les objets) afin d’isoler les informations qui m’intéressent. Ci dessous, ce sont les étapes progressives de la récupération des données. 
 
 ### Etape 0 : 
 <img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/peintresListe0.PNG" width="70">
@@ -42,4 +42,3 @@ sa longueur représente sa durée de vie.
 Maintenant, la largeur du rectangle correspond à la durée de vie. 
 ![](https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/creativeCoding01.PNG)
 
-Je voudrais maintenant que ces rectangles (mais la forme va encore sûrement évoluer) soient dynamiques, et interagissent avec l’utilisateur. (librairie dom)
