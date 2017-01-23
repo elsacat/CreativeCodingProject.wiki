@@ -44,12 +44,9 @@ Maintenant, la largeur du rectangle correspond à la durée de vie.
 
 ### Évolution du concept
 
-Tout en travaillant sur les peintres, j'ai
-
-Mon idée de base était de travailler avec wikidata pour aller à la racine de l’information.
-Celle-ci a un peu évolué.
-Un outil pour m’aider à découvrir/apprendre/explorer les concepts de Human-Computer interaction.
-Je voudrais faire mon projet pratique et théorique du master sur les technologies dans l'éducation. Or il me manque des concepts fontamentaux. 
+En travaillant sur les peintres, j'ai commencé à comprendre la manière dont wikidata et wikipedia fonctionnait.
+Cependant mon idée a évolué, et j'ai pensé à développer un outil pour m’aider à découvrir/apprendre/explorer les concepts de Human-Computer interaction.
+Étant en media design, je m'intéresse aux nouvelles technologies ainsi qu'à leurs impacts sur la société et l'environnement, cependant il me manque des concepts fondamentaux. 
 Comme il y en a des centaines de concepts: 
 
 Partie Wikipedia:
