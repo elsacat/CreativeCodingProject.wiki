@@ -1,4 +1,4 @@
-**Wiki**
+**Accueil**
 
 * [Home](https://github.com/elsacat/CreativeCodingProject/wiki)
 
