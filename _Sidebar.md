@@ -4,6 +4,6 @@
 
 **Développement**
 
-* [Concept](https://github.com/elsacat/CreativeCodingProject/wiki/Concept-original)
+* [Description](https://github.com/elsacat/CreativeCodingProject/wiki/Description-du-concept)
 * [Pistes de départ](https://github.com/elsacat/CreativeCodingProject/wiki/Evolution-du-concept)
 * [Références](https://github.com/elsacat/CreativeCodingProject/wiki/R%C3%A9f%C3%A9rences)
