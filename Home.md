@@ -6,7 +6,7 @@ Cet espace documente le projet du cours donné par [Gordan Savicic](http://www.y
 
 ### Description
 
-Wikipedia Hype Cycle for Emerging Technologies est une visualisation dynamique qui affiche en temps réel [BLABLA]
+Wikipedia Hype Cycle for Emerging Technologies est une visualisation dynamique qui montre la popularité (ou le déclin) des innovations technologiques depuis 2001 jusqu'à aujourd'hui. Chaque ligne de couleur représente le nombre de révisions de la page wikipedia correspondante à cette innovation en fonction du temps. L'hypothèse étant que plus la page est révisée un grand nombre de fois, plus l'innovation est tendance. Le but étant de montrer que le fameux et respecté "Hype Gartner Cycle for Emerging Technologies" donne une vision trop simpliste la réalité.
 
 <div style="text-align:center"><img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/presentation.jpg" width="600"></div>
 Novembre 2016
