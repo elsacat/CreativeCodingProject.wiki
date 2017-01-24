@@ -3,7 +3,7 @@
 A la base, je voulais créer une application qui me montre les innovations technologiques les plus édités, les plus "hype" de wikipedia pour que je puisse avoir une idée des concepts à approfondir pour mon apprentissage de Media Designer.
 <br> <br>
 C'est ainsi que j'ai pensé à la courbe de Gartner, crée par une entreprise américaine Gartner qui apparaît tous le 6 mois dans la revue Wire et qui situe les innovations technologies dans une trajectoire déterminée (Innivation Trigger/Peak of Inflated Expectations/ Trough of Disillusionment/ Slope of Enlightenment/ Plateau of Productivity).
-<br>
+<br><br>
 ![Gartner Hype Cycle](https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/0-Gartner-hype-cycle.jpg)
 
 J'ai donc repris chacune des innovations du graphique et j'ai cherché leur page correspondante dans le wikipedia. Souvent, j'ai trouvé une page telle quelle, parfois j'ai dû choisir un équivalent et rarement, je n'ai même pas trouvé de page dédiée pour l'innovation dans wikipedia. Pour plus de détails concernant mon choix des pages, voir à la fin de cette page, rubrique "Choix des pages".
