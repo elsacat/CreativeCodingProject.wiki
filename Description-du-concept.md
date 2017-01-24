@@ -23,6 +23,21 @@ Comme la superposition des nombreuses lignes rend la lecture difficile, il est p
 
 <img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/virtual_reality_augmented_reality.PNG" width="700">
 
+## Commentaires
+
+Il y aurait beaucoup plus d'analyses et d'interprétations possibles pour ce graphique que je ne saurais imaginer. Voici quelque commentaires et questions que je me pose.
+On remarque que pour certaines innovations telle que Blockchain (database) (en rouge sur le graphique), la courbe de Gartner, qui situe cette innovation au tout début du "Peak of Inflated Expectations", semble cohérent avec la courbe de wikipedia. On remarque en effet un grand pic de révisions ces deux dernières années (1063 révisions pour l'année 2016). C'est donc que cette innovation semble intéresser beaucoup de contributeurs et est un sujet dans l'ère du temps. Si la courbe descend brutalement ensuite, c'est juste que nous sommes au tout début de l'année 2017 et qu'il n'a pas pu encore y avoir beaucoup de modifications.
+Cependant, on remarque aussi des différences entre la courbe de Gartner et celle de Wikipedia. Par exemple, gartner situe "Human augmentation" dans l'innovation trigger, or d'après wikipedia, le pic de modification se trouvait en 2007 (avec révisions) contre 52 pour l'année 2016. La legère augmentation des révisions relatives de ces dernières années (2015 : 35, 2016: 52
+Selon gartner, carbon nanotube est toujours dans le "Peak of Inflated Expectations", or le nombre de révisions pour sa page correspondante ne cesse de décroitre depuis 2006. Cette innovation serait donc peut-être au beau milieu de la vallée de la désillusion. 
+De même, Gartner situe la réalité augmentée comme traversant "Trough of Disillusionment", probablement dû à l’échec des google glass. Or on remarque qu'il y a une augmentation de révisions entre 2015-2016 par rapport à 2014. On peut se demander si cette innovation n'aurait pas commencé l'ascension de the "Slope of Enlightenment".
+## Pistes d'améliorations
+* Je pourrais trouver un autre moyen de convertir ces données en une courbe se rapprochant de la courbe de Gartner. Pour cela, il faudrait faire des calculs supplémentaires en comparant le nombre de révisions d'une innovation à travers le temps pour savoir dans quelle stade du "hype cycle" se situe cette innovation.
+* Je pourrais faire un graphique des révisions cumulées pour avoir une vision d'ensemble des nombres de révisions d'une page.
+* Je pourrais ajuster l'échelle de sorte à ce que les pages qui n'ont pas été beaucoup modifiées puissent être visibles sans être "écrasées" par les pages très populaires.
+* Je pourrais faire en sorte que lorsqu'on clique sur une ligne, des informations telles que justement son niveau de "hype" s'affiche pour cette innovation et non pour toutes.
+* Je pourrais  intégrer d'autres données de Wikipedia comme le nombre de caractère d'une page, le nombre de vues etc.
+* Je pourrais trouver un moyen de structurer les légendes de sorte à ce qu'on puisse trouver plus facilement une innovations.
+* Il y a un bug que je n'arrive pas à résoudre: quand on désactive l'innovation "Smartdust", les années disparaissent de l'axe des abscisses et sont remplacées par "YYYY"
 
 ## Choix des pages
 
