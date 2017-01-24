@@ -56,7 +56,7 @@ Partie Wikipedia:
 (Partie Wikidata)
 <img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/wikiMediaInteraction.PNG" width="700">
 
-Je voudrais créer une application qui me montre les concepts les plus édités, les plus "hype" pour que je puisse commencer mon apprentissage par les choses les plus pertinentes. Un peu comme une courbe de gartner version IHM ou technologies pour l'éducation
+j'ai pensé à créer une application qui me montre les concepts les plus édités, les plus "hype" pour que je puisse commencer mon apprentissage par les choses les plus pertinentes. Un peu comme une courbe de gartner version IHM ou technologies pour l'éducation. C'est ainsi qu'est née mon idée de "Wikipedia Hype Cycle for Emerging Technologies"
 
 ![Gartner Hype Cycle](https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/0-Gartner-hype-cycle.jpg)
 
