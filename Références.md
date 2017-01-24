@@ -5,12 +5,13 @@ Voici la liste de références qui m'ont inspirées certaines pour la forme, d'a
 * [Wikivis](http://scimaps.org/web/maps/wikipedia/) <br>
 
 ## Applications interactives utilisant wikipedia ou d'autres sources de contenu encyclopédique: 
+
 * [The Wikipedia Effect](http://www.willmuto.com/art/wikipedia/) <br>
 * [Wikistalker](http://sepans.com/sp/works/wikistalker/) <br>
 * [Thinkmap Visual Thesaurus](https://www.visualthesaurus.com) <br>
 
-## API et librairies utilisés
-* [Wikipedia Random page](http://en.wikipedia.org/wiki/Special:Randompage) <br>
+## API et librairies utilisées
+
 * [API Wikipedia](https://fr.wikipedia.org/w/api.php)
 * [API Mediawiki](https://www.mediawiki.org/wiki/API:Main_page)
 * [CanvasJS](http://canvasjs.com/)
