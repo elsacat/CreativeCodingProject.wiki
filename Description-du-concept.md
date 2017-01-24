@@ -1,7 +1,7 @@
 ## Récolte des données
 
 A la base, je voulais créer une application qui me montre les innovations technologiques les plus édités, les plus "hype" de wikipedia pour que je puisse avoir une idée des concepts à approfondir pour mon apprentissage de Media Designer.
-<br> 
+<br> <br>
 C'est ainsi que j'ai pensé à la courbe de Gartner, crée par une entreprise américaine Gartner qui apparaît tous le 6 mois dans la revue Wire et qui situe les innovations technologies dans une trajectoire déterminée (Innivation Trigger/Peak of Inflated Expectations/ Trough of Disillusionment/ Slope of Enlightenment/ Plateau of Productivity).
 <br>
 ![Gartner Hype Cycle](https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/0-Gartner-hype-cycle.jpg)
@@ -16,9 +16,9 @@ Après avoir collecter et structuré les données, j'ai construit à l'aide de l
 
 <img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/final_interface.PNG" width="700">
 
-En survolant avec la souris sur un point d'une année, une bulle apparaît et affiche le nombre exacte de révisions des innovations affichée sur le graphique pour l'année en question. <br>
+En survolant avec la souris sur un point d'une année, une bulle apparaît et affiche le nombre exacte de révisions des innovations affichée sur le graphique pour l'année en question. <br> <br>
 Comme la superposition des nombreuses lignes rend la lecture difficile, il est possible de désactiver des innovations en cliquant sur le petit carré de couleur présent à côté de chaque nom de l'innovation. Le graphique devient alors moins chargé.
-
+<br>
 <img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/interface_finale.PNG" width="700">
 
 <img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/final_3.PNG" width="700">
@@ -27,10 +27,10 @@ Comme la superposition des nombreuses lignes rend la lecture difficile, il est p
 
 ## Commentaires
 
-Il y aurait beaucoup plus d'analyses et d'interprétations possibles pour ce graphique que je ne saurais imaginer. Voici quelque commentaires et questions que je me pose. <br>
-On remarque que pour certaines innovations telle que Blockchain (database) (en rouge sur le graphique), la courbe de Gartner, qui situe cette innovation au tout début du "Peak of Inflated Expectations", semble cohérente avec la courbe de révisions wikipedia. On remarque en effet un grand pic de révisions ces deux dernières années (1063 révisions pour l'année 2016). C'est donc que cette innovation semble intéresser beaucoup de contributeurs et est un sujet dans l'ère du temps. Si la courbe descend brutalement ensuite, c'est simplement que nous sommes au tout début de l'année 2017 et qu'il n'y a donc pas pu encore avoir beaucoup de modifications. <br>
-Cependant, on remarque aussi des différences entre la courbe de Gartner et celle de Wikipedia. Par exemple, gartner situe "Human augmentation" dans de stade "innovation trigger". Or d'après wikipedia, le pic de modification se trouvait en 2007 avec 357 révisions contre seulement 52 pour l'année 2016. On observe cependant une légère augmentation des révisions relatives de ces dernières années (2015 : 35, 2016: 52). On peut finalement se poser la question si "human augmentation" ne serait pas dans the "Slope of Enlightenment. <br>
-De même, Gartner situe la réalité augmentée comme traversant "Trough of Disillusionment", probablement dû à l’échec des google glass. Or on remarque qu'il y a une augmentation de révisions entre 2015-2016 par rapport à 2014. On peut se demander si cette innovation n'aurait pas commencé l'ascension de the "Slope of Enlightenment". <br>
+Il y aurait beaucoup plus d'analyses et d'interprétations possibles pour ce graphique que je ne saurais imaginer. Voici quelque commentaires et questions que je me pose. <br><br>
+On remarque que pour certaines innovations telle que Blockchain (database) (en rouge sur le graphique), la courbe de Gartner, qui situe cette innovation au tout début du "Peak of Inflated Expectations", semble cohérente avec la courbe de révisions wikipedia. On remarque en effet un grand pic de révisions ces deux dernières années (1063 révisions pour l'année 2016). C'est donc que cette innovation semble intéresser beaucoup de contributeurs et est un sujet dans l'ère du temps. Si la courbe descend brutalement ensuite, c'est simplement que nous sommes au tout début de l'année 2017 et qu'il n'y a donc pas pu encore avoir beaucoup de modifications. <br><br>
+Cependant, on remarque aussi des différences entre la courbe de Gartner et celle de Wikipedia. Par exemple, gartner situe "Human augmentation" dans de stade "innovation trigger". Or d'après wikipedia, le pic de modification se trouvait en 2007 avec 357 révisions contre seulement 52 pour l'année 2016. On observe cependant une légère augmentation des révisions relatives de ces dernières années (2015 : 35, 2016: 52). On peut finalement se poser la question si "human augmentation" ne serait pas dans the "Slope of Enlightenment. <br><br>
+De même, Gartner situe la réalité augmentée comme traversant "Trough of Disillusionment", probablement dû à l’échec des google glass. Or on remarque qu'il y a une augmentation de révisions entre 2015-2016 par rapport à 2014. On peut se demander si cette innovation n'aurait pas commencé l'ascension de the "Slope of Enlightenment". <br><br>
 Enfin, selon gartner, carbon nanotube est toujours dans le "Peak of Inflated Expectations", or le nombre de révisions pour sa page correspondante ne cesse de décroitre depuis 2006. Cette innovation serait donc peut-être au beau milieu de la vallée de la désillusion. <br>
 
 En conclusion, à travers ces exemples (mais on pourrait en citer des dizaines), je voulais remettre en question la pertinence de la courbe de gartner. Celle-ci est en effet prise très au sérieux par les entreprises et les investisseurs lorsque qu'ils doivent choisir une technologie dans laquelle investir et développer. Or, j'ai montré que la popularité d'une innovation peut dépendre des données que l'on regarde. En ce sens, ma courbe de wikipedia est autant contestable que la courbe de gartner car elle n'intègre pas la complexité et les multi-dimensions qu'il faudrait pour donner une vision plus réaliste et juste de la tendance des innovations technologiques. Enfin, je questionne aussi le fait de situer des innovations dans des stades, chaque innovation a une trajectoire qui lui est propre et son niveau de popularité dépend du publique qui s'y intéresse. On ne peut réduire une innovation à sa simple position dans une courbe.
@@ -46,7 +46,7 @@ En conclusion, à travers ces exemples (mais on pourrait en citer des dizaines),
 
 ## Choix des pages
 
-Innovations technologique trucs où je n'ai su trouvé la page correspondante au terme employé par Gartner mais où j'ai pu trouver une équivalence. 
+Innovations technologique trucs où je n'ai su trouvé la page correspondante au terme employé par Gartner mais où j'ai pu trouver une équivalence. <br>
 
 * Corporate_taxonomy for Enterprise Taxonom and Ontology Management 
 * Natural_language_user_interface and Question_answering for Natural_language_question answering
@@ -63,7 +63,8 @@ Innovations technologique trucs où je n'ai su trouvé la page correspondante au
 * Neuromorphic_engineering for Neuromorphic hardware
 * Artificial_general_intelligence pour general purpose machine intelligence
 
-Innovations technologiques présente dans la courbe de Gartner où je n'ai pas su trouver d'équivalence dans wikipedia:
+Innovations technologiques présente dans la courbe de Gartner où je n'ai pas su trouver d'équivalence dans wikipedia:<br>
+
 * 4D printing
 * contextBrokering
 * Date Broker Paas
