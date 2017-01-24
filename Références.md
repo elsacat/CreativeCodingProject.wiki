@@ -1,10 +1,10 @@
 Voici la liste de références qui m'ont inspirées certaines pour la forme, d'autres pour le contenu. 
-## Exemples de visualisations:
+## Exemples de visualisations
 
 * [Chris Harrison](http://www.chrisharrison.net/index.php/Visualizations/Welcome) <br>
 * [Wikivis](http://scimaps.org/web/maps/wikipedia/) <br>
 
-## Applications interactives utilisant wikipedia ou d'autres sources de contenu encyclopédique: 
+## Applications interactives utilisant wikipedia ou d'autres sources de contenu encyclopédique
 
 * [The Wikipedia Effect](http://www.willmuto.com/art/wikipedia/) <br>
 * [Wikistalker](http://sepans.com/sp/works/wikistalker/) <br>
