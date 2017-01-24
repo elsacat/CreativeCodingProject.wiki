@@ -1,15 +1,14 @@
-A la base, je voulais créer une application qui me montre les innovations technologiques les plus édités, les plus "hype" de wikipedia pour que je puisse avoir une idée des concepts à approfondir pour mon apprentissage de Media Designer. C'est ainsi que j'ai pensé à la courbe de Gartner, crée par une entreprise américaine Gartner qui apparaît tous le 6 mois dans la revue wire et qui situe les innovations technologies dans une trajectoire determinée (Innivation Trigger/Peak of Inflated Expectations/ Trough of Disillusionment/ Slope of Enlightenment/ Plateau of Productivity).
+A la base, je voulais créer une application qui me montre les innovations technologiques les plus édités, les plus "hype" de wikipedia pour que je puisse avoir une idée des concepts à approfondir pour mon apprentissage de Media Designer. C'est ainsi que j'ai pensé à la courbe de Gartner, crée par une entreprise américaine Gartner qui apparaît tous le 6 mois dans la revue Wire et qui situe les innovations technologies dans une trajectoire déterminée (Innivation Trigger/Peak of Inflated Expectations/ Trough of Disillusionment/ Slope of Enlightenment/ Plateau of Productivity).
 
 ![Gartner Hype Cycle](https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/0-Gartner-hype-cycle.jpg)
 
-J'ai donc repris chacune des innovations du graphique et j'ai cherché leur page correspondante dans le wikipedia. Souvent, j'ai trouvé une page telle quelle, parfois j'ai dû choisir un équivalent et rarement, je n'ai même pas trouvé de page dédiée pour l'innovation dans wikipedia. (pour plus de détails, voir à la fin du document).
+J'ai donc repris chacune des innovations du graphique et j'ai cherché leur page correspondante dans le wikipedia. Souvent, j'ai trouvé une page telle quelle, parfois j'ai dû choisir un équivalent et rarement, je n'ai même pas trouvé de page dédiée pour l'innovation dans wikipedia. Pour plus de détails concernant mon choix des pages, voir à la fin de cette page, rubrique "Choix des pages".
+
+Pour chacune de ces innovations (27 au total) j'ai récupéré grâce à l'API de wikipedia chacune des révisions de sa page ainsi que la date à laquelle elle a été faite. En agrégeant les révisions par année, j'ai construit à l'aide de la librairie canvasJS un graphique des nombres de révisions de page par année depuis 2001 jusqu'à aujourd'hui, où chaque ligne de couleur correspond à un innovation. 
 
 <img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/final_interface.PNG" width="700">
 
-est une visualisation dynamique qui montre la popularité (ou le déclin) des innovations technologiques depuis 2001 jusqu'à aujourd'hui. Chaque ligne de couleur représente le nombre de révisions de la page wikipedia correspondante à cette innovation en fonction du temps. L'hypothèse étant que plus la page est révisée un grand nombre de fois, plus l'innovation est tendance. Le but est de montrer que le fameux et respecté "Hype Gartner Cycle" donne une vision trop simpliste la réalité.
-
-
-
+Comme la superposition des nombreuses lignes rend la lecture difficile, il est possible de désactiver des innovations en cliquant sur le petit carré de couleur présent à côté de chaque nom de l'innovation. Le graphique devient moins chargé.
 
 <img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/interface_finale.PNG" width="700">
 
@@ -17,7 +16,7 @@ est une visualisation dynamique qui montre la popularité (ou le déclin) des in
 
 <img src="https://github.com/elsacat/CreativeCodingProject/blob/master/Pictures/virtual_reality_augmented_reality.PNG" width="700">
 
-
+## Choix des pages
 
 Innovations technologique trucs où je n'ai su trouvé la page correspondante au terme employé par Gartner mais où j'ai pu trouver une équivalence. 
 
